@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Your Boston Flight Is Late</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+
+<button id="audio-toggle" aria-label="Toggle sound">
+  <span class="audio-icon">♪</span>
+  <span class="audio-label">SOUND OFF</span>
+</button>
+
+<audio id="snd-ambient" src="sounds/jet-ambience.mp3" loop preload="auto"></audio>
+<audio id="snd-atc" src="sounds/atc-chatter.mp3" preload="auto"></audio>
+<audio id="snd-ding" src="sounds/seatbelt-ding.mp3" preload="auto"></audio>
+<audio id="snd-wind" src="sounds/wind-storm.mp3" preload="auto"></audio>
+<audio id="snd-takeoff" src="sounds/plane-takeoff.mp3" preload="auto"></audio>
+
+<header class="hero" data-sound="ambient">
+  <div class="hero-inner">
+    <p class="kicker">CS617 · Visualizing Boston · Spring 2026</p>
+    <h1>Why Your Boston Flight<br><em>Is Running Late</em></h1>
+    <p class="lede">Every traveler at Logan has waited at the gate watching a delay clock tick. We tend to blame the airline — or the snow. The data tells a different story.</p>
+    <p class="byline">A data story by Ahmet Aldatmaz</p>
+    <div class="scroll-cue">↓ scroll</div>
+  </div>
+  <div class="hero-bg"></div>
+</header>
+
+<main>
+
+<section class="intro">
+  <div class="container narrow">
+    <p>This story is built from <span class="stat" id="stat-flights">—</span> real flight departures from Boston Logan, recorded by the U.S. Bureau of Transportation Statistics across January, April, and July 2025 — paired with weather observations from Logan's own NOAA station.</p>
+    <p>Across those flights, the average departure ran <span class="stat" id="stat-avg">—</span> minutes late, <span class="stat" id="stat-pct">—</span>% left at least 15 minutes behind schedule, and <span class="stat" id="stat-cancel">—</span>% were cancelled outright. But the averages hide the real pattern. Three questions pull it apart.</p>
+  </div>
+</section>
+
+<section class="chapter" id="when" data-sound="atc">
+  <div class="container">
+    <p class="chapter-num">Chapter 01</p>
+    <h2>When are flights delayed?</h2>
+    <p class="chapter-lede">Delays are not random. They follow the clock — building through the day as the airport falls further behind itself.</p>
+
+    <p>Each cell below is the average departure delay for flights leaving Logan at that hour, on that day of the week. The pattern is unmistakable: early-morning flights often leave <em>ahead</em> of schedule, then delays climb steadily into the evening. By 7–9pm, the average flight is leaving 20 to 30 minutes late.</p>
+
+    <div id="heatmap" class="chart"></div>
+
+    <p class="callout">If you can leave Boston before 9am, do it. The first wave of flights starts on time, but every delay ripples into the next departure — so the later you fly, the longer the airport's bad day has had to compound.</p>
+  </div>
+</section>
+
+<section class="chapter" id="who" data-sound="ding">
+  <div class="container">
+    <p class="chapter-num">Chapter 02</p>
+    <h2>Which airlines are most reliable?</h2>
+    <p class="chapter-lede">Not all carriers run the same operation at Logan. The gap between the best and worst is more than ten percentage points.</p>
+
+    <p>Ranked by the share of flights that depart within 15 minutes of schedule, the legacy carriers lead and the ultra-low-cost carriers trail. But the most striking fact isn't at the top of the chart — it's in the volume. JetBlue flies far more departures out of Logan than anyone else, yet sits near the bottom of the reliability ranking.</p>
+
+    <h3 class="subchart-title">On-time rate by airline</h3>
+    <div id="airlines-domestic" class="chart"></div>
+
+    <p class="callout">JetBlue is Logan's hometown airline by sheer volume — nearly three times the flights of its closest competitor — but ranks sixth of eight on punctuality. When most travelers picture "a Boston flight," they're picturing exactly the operation most likely to keep them waiting.</p>
+
+    <p>Reliability also depends on where you're going. You might assume the short hops down the Northeast corridor — New York, DC, Philadelphia — are the safe bets. The data says the opposite: those short-haul flights are <em>less</em> punctual than the long transcontinental routes to the West Coast.</p>
+
+    <h3 class="subchart-title">Short-haul vs long-haul, by airline</h3>
+    <div id="airlines-haul" class="chart"></div>
+
+    <p class="callout">Short Northeast hops get squeezed by congested airspace and quick aircraft turnarounds, while long west-coast flights are padded with schedule buffer. Counterintuitively, the farther you're flying, the more likely you are to leave on time.</p>
+  </div>
+</section>
+
+<section class="chapter" id="why">
+  <div class="container">
+    <p class="chapter-num">Chapter 03</p>
+    <h2>Why are flights delayed?</h2>
+    <p class="chapter-lede">Here's where the conventional wisdom breaks. The Department of Transportation sorts every delay minute into five causes — and at Logan, the villain isn't the one you'd expect.</p>
+
+    <p>Ask any Bostonian why flights are late and they'll say the weather. But weather is one of the <em>smallest</em> contributors to delay minutes at Logan. The real drivers are late-arriving aircraft — the domino effect of one delayed plane throwing off its next flight — and congestion in the national airspace system. And both peak not in winter, but in the busy summer travel month of July.</p>
+
+    <div id="causes" class="chart"></div>
+
+    <p>To make the point concrete, here's the actual weather at Logan over the same period — monthly precipitation and the number of days with measurable rain or snow. Compare it to the delay chart above: the wettest months are not the most delayed ones.</p>
+
+    <div id="weather" class="chart" data-sound="wind"></div>
+
+    <p class="callout">When passengers blame a delay on the snow, the data rarely agrees. Far more often, the culprit is an aircraft that was already running late somewhere else, or an air-traffic system stretched thin by summer demand. The storm gets the blame; the schedule does the damage.</p>
+  </div>
+</section>
+
+<section class="conclusion" data-sound="takeoff">
+  <div class="container narrow">
+    <h2>So whose fault is it?</h2>
+    <p>It depends on when you fly. Pick an early-morning departure to the West Coast and the system runs like clockwork. Pick a Friday evening short-hop in the middle of summer, on Logan's busiest airline, and you're rolling the dice on a network already running ten steps behind itself.</p>
+    <p>The snow gets the blame every winter. But the data points somewhere quieter — to the relentless arithmetic of a busy airport where one late plane becomes two, then four, then your flight.</p>
+    <p>The next time your flight at Logan is late, you'll have a better guess about why.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Data sources.</strong> U.S. Bureau of Transportation Statistics — Reporting Carrier On-Time Performance (January, April, July 2025; departures from BOS). NOAA National Centers for Environmental Information — Local Climatological Data, Boston Logan Station (WBAN 14739). All processing done in Python (pandas); see the project repository for the code.</p>
+    <p class="meta">Ahmet Aldatmaz · CS617 Visualizing Boston · Spring 2026</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

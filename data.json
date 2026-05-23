@@ -1,0 +1,411 @@
+{
+  "heatmap": {
+    "z": [
+      [
+        11.4,
+        1.4,
+        6.9,
+        8.6,
+        10.9,
+        13.0,
+        19.2,
+        17.1,
+        18.4,
+        11.5,
+        20.1,
+        29.3,
+        16.4,
+        18.0,
+        22.1,
+        22.7,
+        15.9,
+        15.3,
+        null
+      ],
+      [
+        -1.9,
+        -0.4,
+        2.4,
+        4.0,
+        2.9,
+        4.6,
+        5.3,
+        6.2,
+        9.7,
+        9.7,
+        10.9,
+        13.7,
+        13.4,
+        23.8,
+        19.1,
+        28.6,
+        16.5,
+        -2.7,
+        null
+      ],
+      [
+        -0.6,
+        1.9,
+        2.8,
+        4.5,
+        2.7,
+        6.7,
+        6.0,
+        16.4,
+        5.9,
+        7.7,
+        10.8,
+        18.2,
+        15.5,
+        16.1,
+        16.3,
+        23.0,
+        11.5,
+        -2.3,
+        null
+      ],
+      [
+        -1.8,
+        -0.3,
+        -0.2,
+        4.4,
+        2.5,
+        8.5,
+        10.2,
+        10.3,
+        16.8,
+        10.7,
+        15.4,
+        30.5,
+        24.0,
+        29.8,
+        40.6,
+        38.6,
+        22.9,
+        31.9,
+        null
+      ],
+      [
+        -1.8,
+        -0.9,
+        3.6,
+        4.1,
+        7.1,
+        8.5,
+        8.5,
+        9.9,
+        12.4,
+        11.5,
+        21.5,
+        26.5,
+        23.7,
+        18.3,
+        24.2,
+        25.5,
+        28.0,
+        0.6,
+        null
+      ],
+      [
+        11.6,
+        2.8,
+        8.2,
+        4.4,
+        9.2,
+        11.3,
+        10.8,
+        11.4,
+        12.0,
+        16.1,
+        14.3,
+        22.3,
+        20.7,
+        26.8,
+        27.6,
+        27.2,
+        22.7,
+        8.9,
+        null
+      ],
+      [
+        1.1,
+        0.0,
+        4.4,
+        3.5,
+        5.1,
+        5.9,
+        7.6,
+        12.4,
+        15.0,
+        9.8,
+        21.8,
+        37.9,
+        27.1,
+        32.3,
+        29.1,
+        42.7,
+        30.8,
+        6.2,
+        null
+      ]
+    ],
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "hours": [
+      "5am",
+      "6am",
+      "7am",
+      "8am",
+      "9am",
+      "10am",
+      "11am",
+      "12pm",
+      "1pm",
+      "2pm",
+      "3pm",
+      "4pm",
+      "5pm",
+      "6pm",
+      "7pm",
+      "8pm",
+      "9pm",
+      "10pm",
+      "11pm"
+    ]
+  },
+  "airlinesDomestic": [
+    {
+      "code": "UA",
+      "name": "United",
+      "onTime": 83.7,
+      "avgDelay": 94.4,
+      "flights": 3089
+    },
+    {
+      "code": "AA",
+      "name": "American",
+      "onTime": 80.7,
+      "avgDelay": 99.1,
+      "flights": 3738
+    },
+    {
+      "code": "DL",
+      "name": "Delta",
+      "onTime": 79.6,
+      "avgDelay": 78.9,
+      "flights": 6272
+    },
+    {
+      "code": "AS",
+      "name": "Alaska",
+      "onTime": 79.1,
+      "avgDelay": 56.8,
+      "flights": 593
+    },
+    {
+      "code": "NK",
+      "name": "Spirit",
+      "onTime": 78.4,
+      "avgDelay": 68.3,
+      "flights": 1313
+    },
+    {
+      "code": "B6",
+      "name": "JetBlue",
+      "onTime": 76.8,
+      "avgDelay": 75.3,
+      "flights": 9756
+    },
+    {
+      "code": "WN",
+      "name": "Southwest",
+      "onTime": 76.2,
+      "avgDelay": 68.8,
+      "flights": 1641
+    },
+    {
+      "code": "F9",
+      "name": "Frontier",
+      "onTime": 70.5,
+      "avgDelay": 81.5,
+      "flights": 396
+    }
+  ],
+  "haul": {
+    "shortHaul": [
+      {
+        "code": "UA",
+        "name": "United",
+        "onTime": 81.0,
+        "avgDelay": 112.6,
+        "flights": 1224
+      },
+      {
+        "code": "NK",
+        "name": "Spirit",
+        "onTime": 79.7,
+        "avgDelay": 70.9,
+        "flights": 237
+      },
+      {
+        "code": "AA",
+        "name": "American",
+        "onTime": 79.3,
+        "avgDelay": 101.1,
+        "flights": 1950
+      },
+      {
+        "code": "B6",
+        "name": "JetBlue",
+        "onTime": 79.2,
+        "avgDelay": 80.2,
+        "flights": 2905
+      },
+      {
+        "code": "WN",
+        "name": "Southwest",
+        "onTime": 79.0,
+        "avgDelay": 86.9,
+        "flights": 568
+      },
+      {
+        "code": "DL",
+        "name": "Delta",
+        "onTime": 78.7,
+        "avgDelay": 82.8,
+        "flights": 1162
+      },
+      {
+        "code": "F9",
+        "name": "Frontier",
+        "onTime": 67.7,
+        "avgDelay": 63.9,
+        "flights": 96
+      }
+    ],
+    "longHaul": [
+      {
+        "code": "UA",
+        "name": "United",
+        "onTime": 85.9,
+        "avgDelay": 63.4,
+        "flights": 1108
+      },
+      {
+        "code": "DL",
+        "name": "Delta",
+        "onTime": 82.3,
+        "avgDelay": 75.1,
+        "flights": 1438
+      },
+      {
+        "code": "AA",
+        "name": "American",
+        "onTime": 81.7,
+        "avgDelay": 131.8,
+        "flights": 578
+      },
+      {
+        "code": "B6",
+        "name": "JetBlue",
+        "onTime": 79.6,
+        "avgDelay": 73.0,
+        "flights": 1768
+      },
+      {
+        "code": "AS",
+        "name": "Alaska",
+        "onTime": 79.1,
+        "avgDelay": 56.8,
+        "flights": 593
+      },
+      {
+        "code": "WN",
+        "name": "Southwest",
+        "onTime": 75.2,
+        "avgDelay": 61.8,
+        "flights": 230
+      }
+    ],
+    "shortHaulOverall": 77.4,
+    "longHaulOverall": 81.1
+  },
+  "causes": {
+    "months": [
+      1,
+      4,
+      7
+    ],
+    "carrier": [
+      4.05,
+      4.51,
+      5.79
+    ],
+    "weather": [
+      0.49,
+      0.21,
+      0.65
+    ],
+    "nas": [
+      4.3,
+      3.69,
+      7.15
+    ],
+    "lateAircraft": [
+      3.57,
+      3.72,
+      9.19
+    ],
+    "security": [
+      0.02,
+      0.0,
+      0.02
+    ]
+  },
+  "weather": {
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "precip": [
+      2.19,
+      3.16,
+      4.12,
+      3.15,
+      7.28,
+      1.34,
+      3.04,
+      0.78
+    ],
+    "wetDays": [
+      6,
+      10,
+      8,
+      14,
+      14,
+      6,
+      8,
+      3
+    ]
+  },
+  "stats": {
+    "totalFlights": 35949,
+    "avgDelay": 12.6,
+    "pctDelayed": 20.4,
+    "pctCancelled": 2.3,
+    "airlineCount": 12
+  }
+}
